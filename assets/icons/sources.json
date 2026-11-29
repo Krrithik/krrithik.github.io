@@ -168,5 +168,29 @@
     "derived_from": "llnl.svg",
     "modification": "Isolated the existing symbol (first rectangle and path); excluded wordmark and adjusted viewBox. Original colors and paths retained.",
     "sha256": "e63ca0526397fdf261871e48f8b474ddf7e4fbcfdaff8e7c0d9490f6f542dfdc"
+  },
+  "jupyter.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/jupyter/jupyter-original.svg",
+    "sha256": "9b246fe756a3b600f68a7af1f17702033a1cdb6417da3a9f695337f584b5d545"
+  },
+  "vitejs.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vitejs/vitejs-original.svg",
+    "sha256": "f84e50febcb3a2a81399c9a1ae76d96dc235428202f91610b6f36bfb5b62051a"
+  },
+  "socketio.svg": {
+    "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/socketio/socketio-original.svg",
+    "sha256": "8eb3ff7176fc26c34c8e3c6887d71717193ff0ae4529de9419ce628413bfb6fb"
+  },
+  "daisyui.svg": {
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/daisyui.svg",
+    "sha256": "d46d3958f4f8d738bfc8c883a3276593d0bd16849057574811796383817a5395"
+  },
+  "tmdb.svg": {
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/themoviedatabase.svg",
+    "sha256": "e136b127f5184f95b999e68548618a8507c878587f5f73af5293c56c59e854a5"
+  },
+  "SIMPLE-ICONS-LICENSE.txt": {
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/LICENSE.md",
+    "sha256": "9046848b63a5c92bff14e4accca80bd987e0623b74adf9226ce5198d312b79d5"
   }
 }

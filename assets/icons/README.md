@@ -10,6 +10,7 @@ SQL uses the generic database icon; Email and Resume use envelope and document i
 
 - `DEVICON-LICENSE.txt` and `BOOTSTRAP-ICONS-LICENSE.txt` contain the upstream MIT licenses.
 - `sources.json` records each download URL and SHA-256 checksum.
+- Project badges also use Jupyter, Vite, and Socket.io SVGs from the same pinned Devicon release. DaisyUI and TMDB use [Simple Icons](https://github.com/simple-icons/simple-icons); its upstream license is included as `SIMPLE-ICONS-LICENSE.txt`. Their download URLs and exact file checksums are recorded in `sources.json`.
 - `llnl-mark.svg` isolates the symbol from `llnl.svg` (first rectangle and path), retaining its original geometry and colors with a fitted viewBox.
 - SVG files are served locally and require no icon CDN, font package, or JavaScript.
 - Skill labels and contact text supply accessible names, so adjacent images use empty alt text to avoid repetition.

@@ -343,8 +343,38 @@ dd {
   font-size: 0.95rem;
   overflow-wrap: anywhere;
 }
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: auto 0 1rem;
+  padding: 0.75rem 0 0;
+}
+.project-tech li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.6rem 0.2rem 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #282332;
+  color: var(--white);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.project-tech img {
+  display: block;
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
+  padding: 0.1rem;
+  border-radius: 0.25rem;
+  background: #fff;
+}
 .project-content .project-links {
-  margin-top: auto;
+  margin-top: 0;
   padding-top: 1rem;
   border-top: 1px solid var(--border);
   font-family: var(--mono);
