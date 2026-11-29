@@ -126,6 +126,45 @@ a:hover {
 .hero {
   padding-block: 6rem 2.5rem;
 }
+.hero-identity {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 22rem);
+  align-items: center;
+  gap: 2rem;
+}
+.hero-identity h1 { font-size: clamp(2.6rem, 6.6vw, 6rem); }
+.hero-identity .greeting { margin-top: 0; }
+.hero-portrait {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.hero-portrait img { display: block; width: 100%; height: auto; }
+/* Blend only the perimeter; the face stays unfiltered and fully readable. */
+.hero-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to right, var(--black), transparent 16%, transparent 84%, var(--black)), linear-gradient(to bottom, var(--black), transparent 14%, transparent 82%, var(--black));
+}
+.portrait-shimmer { position: absolute; inset: 0; pointer-events: none; }
+.shimmer-pixel {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: var(--aqua);
+  pointer-events: none;
+}
+@media (max-width: 54rem) {
+  .hero-identity { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-identity h1 { font-size: clamp(2.6rem, 7.5vw, 6rem); }
+  .hero-portrait { width: min(100%, 18rem); justify-self: center; }
+}
+@media (prefers-reduced-motion: reduce), (hover: none), (pointer: coarse), (max-width: 42rem) {
+  .portrait-shimmer { display: none; }
+}
 .eyebrow,
 .code-label {
   font-family: var(--mono);
