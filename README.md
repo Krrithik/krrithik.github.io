@@ -10,9 +10,13 @@ Open `index.html` in your browser. No installation or build step is required. Go
 - `style.css`: layout, colors, typography, and responsive styles.
 - `script.js`: mobile navigation only. Navigation also works without JavaScript.
 
-## Fill in your content
+## Update your content
 
-Search `index.html` for `[` to find editable placeholders. Keep the HTML tags and replace the text inside them. Replace the three project articles with your own work, or remove unused articles. Remove the placeholder notice when real projects are in place. These placeholders are fields to complete, not claims about your experience.
+The portfolio is populated from the supplied resume and LinkedIn screenshots. Edit the text in `index.html` to keep projects, skills, education, experience, and contact details current. Project illustrations are decorative code labels, not screenshots of the applications. Add actual screenshots with descriptive `alt` text when available. Only source-code links were supplied, so live-demo and research-poster links are omitted.
+
+The internship uses the LinkedIn title (Data Science Intern) and dates (July–August 2026), with technical responsibilities and the July 2026 Data Science Challenge context from the resume. The About section retains the shift from full-stack development toward software and AI engineering.
+
+The linked resume is stored at `assets/Resume_KrrithikEzhilarasan.pdf`. Replace that file when updating the resume. It is an unchanged copy of the supplied PDF, including its contact details. The standalone contact section displays email and professional profiles.
 
 ### Student portfolio checklist
 
