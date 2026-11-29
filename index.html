@@ -94,8 +94,20 @@
     <section id="experience" class="section" aria-labelledby="experience-title">
       <div class="section-heading"><div><p class="eyebrow">Applying software to research</p><h2 id="experience-title">Experience<span class="period">.</span></h2></div></div>
       <article class="experience-card">
-        <div class="experience-heading"><div><p class="code-label">Lawrence Livermore National Laboratory</p><h3>Data Science Intern</h3></div><p class="muted">July–August 2026 · Livermore, CA · On-site</p></div>
-        <p class="experience-summary">Software &amp; AI Workflow Development · 2026 Data Science Challenge<br />Lawrence Livermore National Laboratory / UC Livermore Collaboration Center</p>
+        <div class="experience-heading">
+          <div class="experience-intro">
+            <p class="code-label">Lawrence Livermore National Laboratory</p>
+            <h3 class="title-with-logo"><img class="title-logo llnl-mark" src="assets/icons/llnl-mark.svg" alt="" width="36" height="37" loading="lazy" /><span>Data Science Intern</span></h3>
+            <p class="experience-summary">Software &amp; AI Workflow Development · 2026 Data Science Challenge<br />Lawrence Livermore National Laboratory / UC Livermore Collaboration Center</p>
+          </div>
+          <div class="experience-meta">
+            <p class="muted">July–August 2026 · Livermore, CA · On-site</p>
+            <a class="media-preview poster-preview" href="assets/images/llnl-research-poster.jpg" data-image-preview data-image-title="LLNL research poster" aria-label="Enlarge the LLNL research poster">
+              <img src="assets/images/llnl-research-poster.jpg" alt="Research poster: Defect Detection using Agentic AI in 3D-Printed Octet Lattices, including CT analysis, defect visualization, and measurement workflows." width="1322" height="744" loading="lazy" />
+              <span class="media-caption">Enlarge poster</span>
+            </a>
+          </div>
+        </div>
         <h4>Defect Detection using Agentic AI in 3D-Printed Octet Lattices</h4>
         <ul class="experience-details">
           <li>Engineered an interactive X-ray CT inspection platform for additively manufactured octet lattices, with measurement-analysis pipelines across approximately 18,000 registered struts, including thickness distributions, comparisons with a 350 µm target, and relative-density estimation.</li>
@@ -104,10 +116,16 @@
         </ul>
       </article>
       <aside class="award-card" aria-labelledby="award-title">
-        <p class="code-label">// honors &amp; awards</p>
-        <h3 id="award-title">Plot-A-Thon 2026 Overall Winner</h3>
-        <p class="muted">CSU Channel Islands · February 2026</p>
-        <p>Best Overall, Best in Data Analysis, and Best in Data Communication for <a href="#projects">Beats and Battlefields</a>.</p>
+        <div class="award-copy">
+          <p class="code-label">// honors &amp; awards</p>
+          <h3 id="award-title" class="title-with-logo"><img class="title-logo" src="assets/images/plot-a-thon-logo.png" alt="" width="862" height="313" loading="lazy" /><span>Plot-A-Thon 2026 Overall Winner</span></h3>
+          <p class="muted">CSU Channel Islands · February 2026</p>
+          <p>Best Overall, Best in Data Analysis, and Best in Data Communication for <a href="#projects">Beats and Battlefields</a>.</p>
+        </div>
+        <a class="media-preview certificate-preview" href="assets/images/plot-a-thon-certificate.png" data-image-preview data-image-title="Plot-A-Thon certificate of recognition" aria-label="Enlarge the Plot-A-Thon certificate of recognition">
+          <img src="assets/images/plot-a-thon-certificate.png" alt="CSU Channel Islands certificate awarded to Krrithik Ezhilarasan for Best Visualization Overall, Best in Data Analysis, and Best in Data Communicating at Plot-A-Thon, February 20–21, 2026." width="1287" height="994" loading="lazy" />
+          <span class="media-caption">Enlarge certificate</span>
+        </a>
       </aside>
     </section>
 
@@ -203,5 +221,15 @@
       </ul>
     </section>
   </main>
+  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-dialog-title">
+    <div class="image-dialog-content">
+      <div class="image-dialog-header">
+        <h2 id="image-dialog-title">Image preview</h2>
+        <button class="image-dialog-close" type="button" autofocus>Close</button>
+      </div>
+      <img class="image-dialog-image" id="image-dialog-image" alt="" />
+      <a class="image-original-link" id="image-original-link" href="assets/images/llnl-research-poster.jpg" target="_blank" rel="noopener">Open full-size image in a new tab</a>
+    </div>
+  </dialog>
 </body>
 </html>

@@ -6,8 +6,11 @@ Technology brand SVGs are downloaded unchanged from [Devicon](https://github.com
 
 SQL uses the generic database icon; Email and Resume use envelope and document icons from [Bootstrap Icons v1.11.3](https://github.com/twbs/icons/tree/v1.11.3). SQL, email, and resume documents have no single official brand logo.
 
+`llnl.svg` is the LLNL logo downloaded unchanged from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lawrence_Livermore_National_Laboratory_logo.svg), where the author is identified as Lawrence Livermore National Laboratory. It is separate from the Devicon collection. The Plot-A-Thon logo at `../images/plot-a-thon-logo.png` is downloaded unchanged from [CSU Channel Islands' event page](https://www.csuci.edu/student-life/writing-center/events.html), using its [official PNG](https://www.csuci.edu/student-life/writing-center/plot-a-thon/plotathon-logo.png). These organization logos are not covered by the bundled icon-collection licenses.
+
 - `DEVICON-LICENSE.txt` and `BOOTSTRAP-ICONS-LICENSE.txt` contain the upstream MIT licenses.
 - `sources.json` records each download URL and SHA-256 checksum.
+- `llnl-mark.svg` isolates the symbol from `llnl.svg` (first rectangle and path), retaining its original geometry and colors with a fitted viewBox.
 - SVG files are served locally and require no icon CDN, font package, or JavaScript.
 - Skill labels and contact text supply accessible names, so adjacent images use empty alt text to avoid repetition.
 - Dark artwork is displayed on a light plate without recoloring. Only the generic Email and Resume glyphs are inverted in CSS for contrast.

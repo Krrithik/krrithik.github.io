@@ -8,11 +8,13 @@ Open `index.html` in your browser. No installation or build step is required. Go
 
 - `index.html`: content, sections, and links.
 - `style.css`: layout, colors, typography, and responsive styles.
-- `script.js`: mobile navigation only. Navigation also works without JavaScript.
+- `script.js`: mobile navigation and an accessible image-preview dialog. Without JavaScript, navigation stays visible and image links open their original files.
 
 ## Update your content
 
-The portfolio is populated from the supplied resume and LinkedIn screenshots. Edit the text in `index.html` to keep projects, skills, education, experience, and contact details current. Project illustrations are decorative code labels, not screenshots of the applications. Add actual screenshots with descriptive `alt` text when available. Only source-code links were supplied, so live-demo and research-poster links are omitted.
+The portfolio is populated from the supplied resume and LinkedIn screenshots. Edit the text in `index.html` to keep projects, skills, education, experience, and contact details current. Project illustrations are decorative code labels, not screenshots of the applications. Add actual screenshots with descriptive `alt` text when available. Project cards link to source code; live demos are omitted because no demo URLs were supplied.
+
+The LLNL research poster and Plot-A-Thon certificate are stored in `assets/images/`. Their clickable previews open a native modal dialog with a close button, Escape dismissal, backdrop dismissal, focus restoration, and a link to open the original image at full size. Check both previews with a mouse and keyboard after updates.
 
 The internship uses the LinkedIn title (Data Science Intern) and dates (July–August 2026), with technical responsibilities and the July 2026 Data Science Challenge context from the resume. The About section retains the shift from full-stack development toward software and AI engineering.
 

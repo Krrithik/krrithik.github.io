@@ -315,7 +315,40 @@ dd {
   margin-top: 0.75rem;
   font-size: 1.4rem;
 }
-.experience-heading > p {
+.experience-intro { flex: 1 1 22rem; min-width: 0; }
+.title-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.title-with-logo > span { min-width: 0; }
+.title-logo {
+  display: block;
+  flex: 0 0 7rem;
+  width: 7rem;
+  height: 2.75rem;
+  object-fit: contain;
+  padding: 0.35rem;
+  border-radius: 0.3rem;
+  background: #fff;
+}
+.title-logo.llnl-mark {
+  flex-basis: 2.5rem;
+  width: 2.5rem;
+  height: 2.6rem;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.experience-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin-left: auto;
+  max-width: 100%;
+}
+.experience-meta > p {
   font-size: 0.875rem;
 }
 .experience-summary {
@@ -335,6 +368,10 @@ dd {
   margin-top: 0.75rem;
 }
 .award-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 10rem;
+  align-items: center;
+  gap: 1.5rem;
   margin-top: 1.5rem;
   padding: 1.5rem 2rem;
   border-left: 2px solid var(--magenta);
@@ -343,7 +380,7 @@ dd {
 .award-card h3 {
   margin-block: 0.75rem 0.5rem;
 }
-.award-card > p:last-child {
+.award-copy > p:last-child {
   margin-top: 0.75rem;
 }
 .skills-grid {
@@ -513,6 +550,77 @@ dd {
   font-weight: 700;
   overflow-wrap: anywhere;
   line-height: 1.5;
+}
+.media-preview {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  overflow: hidden;
+  background: var(--black);
+  color: var(--white);
+  text-decoration: none;
+  cursor: zoom-in;
+}
+.media-preview:hover { border-color: var(--aqua); color: var(--white); }
+.media-preview img { display: block; width: 100%; height: auto; }
+.poster-preview { width: 11rem; }
+.certificate-preview { width: 10rem; justify-self: end; }
+.media-caption {
+  display: block;
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--aqua);
+}
+.image-modal-open { overflow: hidden; }
+.image-dialog {
+  width: min(96vw, 92rem);
+  max-width: none;
+  max-height: 94vh;
+  max-height: 94dvh;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  color: var(--white);
+}
+.image-dialog::backdrop { background: rgb(8 6 14 / 88%); }
+.image-dialog-content { padding: clamp(0.75rem, 2vw, 1.5rem); }
+.image-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.image-dialog-header h2 { font-size: clamp(1rem, 2.5vw, 1.35rem); letter-spacing: normal; }
+.image-dialog-close {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--aqua);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--aqua);
+  font: 0.875rem var(--mono);
+  cursor: pointer;
+}
+.image-dialog-close:hover { background: var(--aqua); color: var(--black); }
+.image-dialog-image {
+  display: block;
+  width: 100%;
+  max-height: 74vh;
+  max-height: 74dvh;
+  object-fit: contain;
+}
+.image-original-link { display: inline-block; margin-top: 1rem; font-size: 0.875rem; }
+@media (max-width: 34rem) {
+  .title-with-logo { flex-wrap: wrap; }
+  .award-card { grid-template-columns: 1fr; }
+  .certificate-preview { justify-self: start; }
+  .experience-meta { align-items: flex-start; margin-left: 0; }
 }
 @media (max-width: 60rem) {
   .site-header {

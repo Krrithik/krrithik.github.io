@@ -158,5 +158,15 @@
   "csub.svg": {
     "source": "https://www.csub.edu/_resources/images/csub-logo-header.svg",
     "sha256": "53506a7c5e8bd9b99f20b2a9223814805245fa903962e2360e890fcae8963464"
+  },
+  "llnl.svg": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lawrence_Livermore_National_Laboratory_logo.svg",
+    "sha256": "2f14cc5402ba6302412c0c28eb2d7dae15e3fa53fc8344929ee83201280f432b"
+  },
+  "llnl-mark.svg": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lawrence_Livermore_National_Laboratory_logo.svg",
+    "derived_from": "llnl.svg",
+    "modification": "Isolated the existing symbol (first rectangle and path); excluded wordmark and adjusted viewBox. Original colors and paths retained.",
+    "sha256": "e63ca0526397fdf261871e48f8b474ddf7e4fbcfdaff8e7c0d9490f6f542dfdc"
   }
 }

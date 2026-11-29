@@ -42,3 +42,39 @@ if (menuToggle && navigation) {
   mobileViewport.addEventListener("change", syncViewport);
   syncViewport();
 }
+
+// Links still open the original local images when dialog support is unavailable.
+const imageDialog = document.querySelector("#image-dialog");
+if (imageDialog && typeof imageDialog.showModal === "function") {
+  const enlargedImage = document.querySelector("#image-dialog-image");
+  const imageTitle = document.querySelector("#image-dialog-title");
+  const originalLink = document.querySelector("#image-original-link");
+  const closeButton = imageDialog.querySelector(".image-dialog-close");
+  let imageTrigger = null;
+
+  document.querySelectorAll("[data-image-preview]").forEach((preview) => {
+    preview.setAttribute("aria-haspopup", "dialog");
+    preview.addEventListener("click", (event) => {
+      // Preserve browser shortcuts such as Ctrl/Cmd-click to open the original.
+      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      imageTrigger = preview;
+      enlargedImage.src = preview.href;
+      enlargedImage.alt = preview.querySelector("img").alt;
+      imageTitle.textContent = preview.dataset.imageTitle;
+      originalLink.href = preview.href;
+      imageDialog.showModal();
+      document.documentElement.classList.add("image-modal-open");
+    });
+  });
+
+  closeButton.addEventListener("click", () => imageDialog.close());
+  imageDialog.addEventListener("click", (event) => {
+    if (event.target === imageDialog) imageDialog.close();
+  });
+  // Native dialog supplies Escape dismissal, focus containment, and inert background.
+  imageDialog.addEventListener("close", () => {
+    document.documentElement.classList.remove("image-modal-open");
+    imageTrigger?.focus({ preventScroll: true });
+  });
+}
