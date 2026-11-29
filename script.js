@@ -75,6 +75,7 @@ if (imageDialog && typeof imageDialog.showModal === "function") {
   // Native dialog supplies Escape dismissal, focus containment, and inert background.
   imageDialog.addEventListener("close", () => {
     document.documentElement.classList.remove("image-modal-open");
+    enlargedImage.removeAttribute("src");
     imageTrigger?.focus({ preventScroll: true });
   });
 }

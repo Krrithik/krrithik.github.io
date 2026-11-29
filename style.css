@@ -259,6 +259,19 @@ h3 {
 .preview-plum {
   background: linear-gradient(135deg, var(--plum), var(--black));
 }
+.project-preview.project-media {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  height: 13rem;
+  padding: 0;
+  background: #110e19;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+.project-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-media:hover img { opacity: 0.9; }
+.project-preview.project-media:focus-visible { outline-offset: -4px; }
 .project-preview .preview-caption {
   color: var(--muted);
   font-size: 0.875rem;
@@ -576,46 +589,67 @@ dd {
 }
 .image-modal-open { overflow: hidden; }
 .image-dialog {
-  width: min(96vw, 92rem);
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
   max-width: none;
-  max-height: 94vh;
-  max-height: 94dvh;
+  max-height: none;
+  margin: 0;
   padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
-  background: var(--surface);
-  color: var(--white);
-}
-.image-dialog::backdrop { background: rgb(8 6 14 / 88%); }
-.image-dialog-content { padding: clamp(0.75rem, 2vw, 1.5rem); }
-.image-dialog-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-.image-dialog-header h2 { font-size: clamp(1rem, 2.5vw, 1.35rem); letter-spacing: normal; }
-.image-dialog-close {
-  flex-shrink: 0;
-  min-height: 44px;
-  padding: 0.5rem 1rem;
-  border: 1px solid var(--aqua);
-  border-radius: 0.3rem;
+  border: 0;
+  border-radius: 0;
   background: transparent;
-  color: var(--aqua);
-  font: 0.875rem var(--mono);
-  cursor: pointer;
+  color: var(--white);
+  outline: none;
 }
-.image-dialog-close:hover { background: var(--aqua); color: var(--black); }
+.image-dialog[open] { display: grid; place-items: center; }
+.image-dialog::backdrop {
+  background: rgb(15 12 24 / 58%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.image-dialog-content { display: contents; }
+.image-dialog-header { display: contents; }
+.image-dialog-header h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .image-dialog-image {
   display: block;
-  width: 100%;
-  max-height: 74vh;
-  max-height: 74dvh;
+  width: auto;
+  height: auto;
+  max-width: 92vw;
+  max-height: 88vh;
+  max-height: 88dvh;
   object-fit: contain;
 }
-.image-original-link { display: inline-block; margin-top: 1rem; font-size: 0.875rem; }
+/* Keep controls accessible without adding a visible frame around the image. */
+.image-dialog-close, .image-original-link {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.image-dialog-close:focus-visible, .image-original-link:focus-visible {
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  clip-path: none;
+  background: var(--black);
+  color: var(--aqua);
+  font: 0.875rem var(--mono);
+  border: 0;
+  z-index: 1;
+}
+.image-dialog-close:focus-visible { top: 1rem; right: 1rem; }
+.image-original-link:focus-visible { bottom: 0.75rem; left: 50%; transform: translateX(-50%); }
 @media (max-width: 34rem) {
   .title-with-logo { flex-wrap: wrap; }
   .award-card { grid-template-columns: 1fr; }

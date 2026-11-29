@@ -47,7 +47,7 @@
       </div>
       <div class="project-grid">
         <article class="project-card">
-          <div class="project-preview" aria-hidden="true"><span>data.tell_a_story()</span><span class="preview-caption">Data visualization</span></div>
+          <a class="project-preview project-media" href="assets/images/beats-and-battlefields-infographic.png" data-image-preview data-image-title="Beats and Battlefields infographic" aria-label="Enlarge Beats and Battlefields infographic"><img src="assets/images/beats-and-battlefields-infographic.png" alt="Infographic showing how gaming platforms and multiplayer communication influence music discovery." width="800" height="2000" loading="lazy" /></a>
           <div class="project-content">
             <p class="code-label">February 2026 · Plot-A-Thon</p>
             <h3>Beats and Battlefields</h3>
@@ -61,7 +61,7 @@
           </div>
         </article>
         <article class="project-card">
-          <div class="project-preview preview-blue" aria-hidden="true"><span>socket.emit('hello')</span><span class="preview-caption">Real-time communication</span></div>
+          <a class="project-preview project-media" href="assets/images/chatterbox-demo.gif" data-image-preview data-image-title="Chatterbox demo" aria-label="Enlarge Chatterbox demo"><img src="assets/images/chatterbox-demo.gif" alt="Animated demonstration of the Chatterbox chat application." width="1080" height="676" loading="lazy" /></a>
           <div class="project-content">
             <p class="code-label">March–May 2025 · Web application</p>
             <h3>Chatterbox</h3>
@@ -75,7 +75,7 @@
           </div>
         </article>
         <article class="project-card">
-          <div class="project-preview preview-plum" aria-hidden="true"><span>movies.find('next')</span><span class="preview-caption">Movie discovery &amp; journaling</span></div>
+          <a class="project-preview project-media" href="assets/images/scene-it-demo.gif" data-image-preview data-image-title="Scene It demo" aria-label="Enlarge Scene It demo"><img src="assets/images/scene-it-demo.gif" alt="Animated demonstration of the Scene It movie diary application." width="1080" height="780" loading="lazy" /></a>
           <div class="project-content">
             <p class="code-label">May 2025 · Web application</p>
             <h3>Scene It</h3>
@@ -221,11 +221,11 @@
       </ul>
     </section>
   </main>
-  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-dialog-title">
+  <dialog class="image-dialog" id="image-dialog" aria-labelledby="image-dialog-title" tabindex="-1" autofocus>
     <div class="image-dialog-content">
       <div class="image-dialog-header">
         <h2 id="image-dialog-title">Image preview</h2>
-        <button class="image-dialog-close" type="button" autofocus>Close</button>
+        <button class="image-dialog-close" type="button" aria-label="Close image preview">Close</button>
       </div>
       <img class="image-dialog-image" id="image-dialog-image" alt="" />
       <a class="image-original-link" id="image-original-link" href="assets/images/llnl-research-poster.jpg" target="_blank" rel="noopener">Open full-size image in a new tab</a>

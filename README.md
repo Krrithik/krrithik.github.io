@@ -12,9 +12,9 @@ Open `index.html` in your browser. No installation or build step is required. Go
 
 ## Update your content
 
-The portfolio is populated from the supplied resume and LinkedIn screenshots. Edit the text in `index.html` to keep projects, skills, education, experience, and contact details current. Project illustrations are decorative code labels, not screenshots of the applications. Add actual screenshots with descriptive `alt` text when available. Project cards link to source code; live demos are omitted because no demo URLs were supplied.
+The portfolio is populated from the supplied resume and LinkedIn screenshots. Edit the text in `index.html` to keep projects, skills, education, experience, and contact details current. Project cards show the supplied Beats and Battlefields infographic and animated Chatterbox and Scene It GIF demos, stored locally in `assets/images/`. They link to source code; live website demos are omitted because no demo URLs were supplied.
 
-The LLNL research poster and Plot-A-Thon certificate are stored in `assets/images/`. Their clickable previews open a native modal dialog with a close button, Escape dismissal, backdrop dismissal, focus restoration, and a link to open the original image at full size. Check both previews with a mouse and keyboard after updates.
+The LLNL research poster and Plot-A-Thon certificate are also stored in `assets/images/`. All five previews share a borderless image modal with a translucent, blurred backdrop. Click outside the image or press Escape to close it. Keyboard users can Tab to the close control or the original-image link; these controls become visible on keyboard focus. Focus returns to the preview after dismissal. Without JavaScript, preview links open the original media files. Check all previews with a mouse and keyboard after updates.
 
 The internship uses the LinkedIn title (Data Science Intern) and dates (July–August 2026), with technical responsibilities and the July 2026 Data Science Challenge context from the resume. The About section retains the shift from full-stack development toward software and AI engineering.
 
