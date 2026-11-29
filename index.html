@@ -1,27 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Krrithik's Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oxygen+Mono&family=Oxygen:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <section id="intro">
-      <p class="name">Hey, my name is <span>Krrithik Ezhilarasan.</span></p>
-      <h2>I am a student.</h2>
-      <p>I am in the path of becoming a FullStack Developer.</p>
-      <p>
-        Currently I am studying in
-        <a href="https://www.csub.edu/">California State University</a>
-      </p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Krrithik Ezhilarasan's student developer portfolio. Projects, technical interests, and a journey toward full-stack development." />
+  <title>Krrithik Ezhilarasan | Student Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oxygen+Mono&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header container">
+    <a class="wordmark" href="#intro" aria-label="Krrithik, home"><span aria-hidden="true">&lt;</span>krrithik<span aria-hidden="true"> /&gt;</span></a>
+    <nav aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <ul id="navigation" class="navigation">
+        <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section id="intro" class="hero" aria-labelledby="intro-title">
+      <p class="eyebrow">Student. Curious mind. Developer in progress.</p>
+      <p class="greeting">Hey, my name is</p>
+      <h1 id="intro-title">Krrithik<br />Ezhilarasan<span class="period">.</span></h1>
+      <p class="hero-role">Learning to build for the web.</p>
+      <p class="hero-description">I’m a student working toward becoming a full-stack developer, currently studying at <a href="https://www.csub.edu/">California State University</a>.</p>
+      <div class="hero-actions"><a class="button" href="#projects">Explore my projects</a><a class="text-link" href="#contact">Get in touch</a></div>
+      <div class="hero-footnote"><span class="code-label">// the journey</span><span>Learning, building, and improving along the way.</span></div>
     </section>
-    <h4>Website still underconstruction...</h4>
-  </body>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">Putting ideas into practice</p><h2 id="projects-title">Selected projects<span class="period">.</span></h2></div><p class="section-note">A space for the things I build.</p></div>
+      <p class="placeholder-notice">Portfolio in progress — the entries below are placeholders for future project details.</p>
+      <!-- Replace these articles with real projects, screenshots with descriptive alt text, and valid source/demo links. -->
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-preview" aria-hidden="true"><span>&lt;project /&gt;</span><span class="preview-caption">Your project screenshot</span></div>
+          <div class="project-content"><p class="code-label">Project placeholder</p><h3>[Project name]</h3><p>[Describe the problem, who this helps, and what you built.]</p><dl><dt>My contribution</dt><dd>[Your role and a technical decision.]</dd><dt>Outcome</dt><dd>[A result or something you learned.]</dd><dt>Built with</dt><dd>[Languages, frameworks, and tools.]</dd></dl><p class="pending-links">Source code / Live demo — add links</p></div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview preview-blue" aria-hidden="true"><span>{ idea: build }</span><span class="preview-caption">Your project screenshot</span></div>
+          <div class="project-content"><p class="code-label">Project placeholder</p><h3>[Project name]</h3><p>[Describe the problem, who this helps, and what you built.]</p><dl><dt>My contribution</dt><dd>[Your role and a technical decision.]</dd><dt>Outcome</dt><dd>[A result or something you learned.]</dd><dt>Built with</dt><dd>[Languages, frameworks, and tools.]</dd></dl><p class="pending-links">Source code / Live demo — add links</p></div>
+        </article>
+        <article class="project-card">
+          <div class="project-preview preview-plum" aria-hidden="true"><span>build.learn.repeat()</span><span class="preview-caption">Your project screenshot</span></div>
+          <div class="project-content"><p class="code-label">Project placeholder</p><h3>[Project name]</h3><p>[Describe the problem, who this helps, and what you built.]</p><dl><dt>My contribution</dt><dd>[Your role and a technical decision.]</dd><dt>Outcome</dt><dd>[A result or something you learned.]</dd><dt>Built with</dt><dd>[Languages, frameworks, and tools.]</dd></dl><p class="pending-links">Source code / Live demo — add links</p></div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="section-heading"><div><p class="eyebrow">My growing toolkit</p><h2 id="skills-title">Technical skills<span class="period">.</span></h2></div></div>
+      <p class="section-intro">[Add skills you can explain and demonstrate through your projects or coursework.]</p>
+      <div class="skills-grid"><div class="skill-group"><h3>Languages</h3><p>[Your programming languages]</p></div><div class="skill-group"><h3>Frameworks &amp; libraries</h3><p>[Your frameworks and libraries]</p></div><div class="skill-group"><h3>Databases</h3><p>[Your database technologies]</p></div><div class="skill-group"><h3>Tools &amp; workflow</h3><p>[Your development tools]</p></div></div>
+    </section>
+    <section id="about" class="section about-grid" aria-labelledby="about-title">
+      <div><p class="eyebrow">A little about me</p><h2 id="about-title">Always learning<span class="period">.</span></h2><p class="about-copy">I’m a student on the path to becoming a full-stack developer.</p><p class="muted">[Share what sparked your interest in computer science, what you enjoy building, and what you’re learning next.]</p><p class="muted">[Add the kinds of internships or engineering problems that interest you.]</p></div>
+      <div class="education"><p class="code-label">// education</p><h3><a href="https://www.csub.edu/">California State University</a></h3><dl><dt>Degree</dt><dd>[Degree and major]</dd><dt>Expected graduation</dt><dd>[Month, year]</dd><dt>Relevant coursework</dt><dd>[Courses related to your target roles]</dd></dl></div>
+    </section>
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <p class="eyebrow">Let’s connect</p><h2 id="contact-title">Start a conversation<span class="period">.</span></h2><p>[Add a short invitation to discuss internships, projects, or collaboration.]</p>
+      <!-- Turn these placeholders into anchors after adding valid destinations. -->
+      <ul class="contact-list" aria-label="Contact details to add"><li><span>Email</span>[Your professional email]</li><li><span>GitHub</span>[Your profile URL]</li><li><span>LinkedIn</span>[Your profile URL]</li><li><span>Resume</span>[Add your resume PDF]</li></ul>
+    </section>
+  </main>
+  <footer class="site-footer container"><p>Krrithik Ezhilarasan</p><p>Built with HTML, CSS &amp; JavaScript.</p></footer>
+</body>
 </html>

@@ -1,0 +1,33 @@
+# Krrithik's portfolio
+
+A student developer portfolio built with plain HTML, CSS, and JavaScript. The existing Oxygen / Oxygen Mono fonts and dark aqua-and-magenta palette are preserved.
+
+## Run locally
+
+Open `index.html` in your browser. No installation or build step is required. Google Fonts load when online; system sans-serif and monospace fonts work offline.
+
+- `index.html`: content, sections, and links.
+- `style.css`: layout, colors, typography, and responsive styles.
+- `script.js`: mobile navigation only. Navigation also works without JavaScript.
+
+## Fill in your content
+
+Search `index.html` for `[` to find editable placeholders. Keep the HTML tags and replace the text inside them. Replace the three project articles with your own work, or remove unused articles. Remove the placeholder notice when real projects are in place. These placeholders are fields to complete, not claims about your experience.
+
+### Student portfolio checklist
+
+- [ ] **Introduction:** name, target role, a short professional summary, and internship interests.
+- [ ] **Projects:** two or three strong examples from personal work or coursework. Explain the problem, intended users, your individual contribution, a technical decision, and the result or learning. Include languages and tools, a useful screenshot with descriptive `alt` text, source code, and a live demo when available. For team projects, distinguish your contribution.
+- [ ] **Skills:** group languages, frameworks and libraries, databases, and development tools. List skills you can discuss and demonstrate; avoid arbitrary percentage ratings.
+- [ ] **Education:** institution, degree and major, expected graduation, and relevant courses. GPA and honors are optional. Check the university's display name and link.
+- [ ] **About:** explain what interests you in computer science, what you enjoy building, and what you are learning next.
+- [ ] **Experience, when available:** add internships, research, volunteering, hackathons, or club contributions with concrete responsibilities and outcomes. Add a section only when you have content for it.
+- [ ] **Contact:** professional email, GitHub, and LinkedIn. Replace plain placeholders with real links, for example `<a href="mailto:you@example.com">you@example.com</a>`. Do not publish example addresses.
+- [ ] **Resume:** add a current PDF to the repository and replace its placeholder with a link such as `<a href="resume.pdf">View resume (PDF)</a>`. Keep claims and dates consistent with the site.
+- [ ] **Before sharing:** remove all bracketed placeholders and construction notes, proofread, verify every link, review repository READMEs, and ensure all claims are accurate. Never include credentials or private information.
+
+## Review your changes
+
+Open the page at desktop and narrow mobile widths. Check that text remains readable, cards stack, and nothing overflows horizontally. Use Tab and Enter to follow links and operate the mobile menu; Escape closes it and returns focus to the menu button. Test a resize with the menu open. Disable JavaScript and confirm that navigation remains visible. Check the page offline for usable fallback fonts and styling.
+
+There are no dependencies, framework, backend, form submissions, analytics, or build tools. Deployment is separate; this change does not publish the site or modify its domain configuration.
